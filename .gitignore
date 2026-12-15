@@ -1,0 +1,30 @@
+# Raw and processed datasets
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment and credentials
+.env
+.env.*
+config.ini
+
+# Power BI files
+*.pbix
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
