@@ -45,7 +45,8 @@ Dataset dimensions will be verified during initial inspection.
 | Matplotlib | Data visualisation |
 | Power BI | Interactive dashboards |
 | DAX | Business intelligence calculations |
-| Jupyter Notebook | Analytical development |
+| PyCharm | Python development environment |
+| Jupyter Notebook | Interactive data analysis within PyCharm |
 | GitHub | Version control and documentation |
 
 ## Analytical Methodology
